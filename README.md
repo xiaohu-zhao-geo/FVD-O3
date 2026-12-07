@@ -2,7 +2,7 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)
-![Status: Under Review](https://img.shields.io/badge/status-under%20review-lightgrey.svg)
+![Status: Published](https://img.shields.io/badge/status-published-brightgreen.svg)
 
 A Python implementation of the **FVD-O3** workflow for factorial variance decomposition of simulated near-surface ozone responses to anthropogenic precursor emission changes in AerChemMIP.
 
