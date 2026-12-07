@@ -47,4 +47,4 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Citation
 
-Citation information will be provided upon formal publication of the associated research paper.
+Zhao, X., Huang, G., Li, Y., Li, Z., & Wei, H. (2026). Small interaction variance masks substantial non-additive responses in terrestrial near-surface ozone. *Environmental Science and Ecotechnology*, 100792. [https://doi.org/10.1016/j.ese.2026.100792](https://doi.org/10.1016/j.ese.2026.100792)
